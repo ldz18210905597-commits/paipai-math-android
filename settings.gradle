@@ -1,0 +1,2 @@
+rootProject.name = "PaipaiMath"
+include ':app'
